@@ -1,0 +1,13 @@
+*.rpyc
+*.rpymc
+*.rpyb
+cache/
+saves/
+reader-data/
+tmp/
+*.log
+log.txt
+traceback.txt
+errors.txt
+.env
+*.zip

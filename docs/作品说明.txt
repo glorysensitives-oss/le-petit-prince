@@ -1,0 +1,21 @@
+Le Petit Prince　·　小王子
+A Bilingual Kinetic Novel　｜　1.0.2
+
+原作　Antoine de Saint-Exupéry
+游戏制作者：ChatGPT&Junmin Yan
+
+飞行员在沙漠里遇见一个请求他画羊的孩子。后来，一棵树、一桶水，甚至听不见的笑声，都有了属于他们两个人的意义。这部动态小说邀请你跟着飞行员的回忆，读完从献词到最后一封信的故事。
+
+阅读与文本
+法文据项目保存的 Ebooks libres et gratuits 电子版（ELG，2008），按原著顺序编排，含献词及二十七章。中文为项目译文初校稿。目录小标题、学习注释和画页编号为项目所加。全书为线性阅读，语言选择不改变内容或结局。
+
+图像与声音
+项目以原作者水彩插画为美术参考，包含 AI 辅助创作的画面和项目制作的演出。新增画面不作为作者原稿。配乐、环境声和拟音依段落进入，若干场景有意保留安静。
+
+程序与字体
+Ren’Py 8.6.2.26112614　·　Windows x64
+引擎与所附组件的许可说明见 PetitPrince-1.0.2/renpy/LICENSE.txt。
+中文正文和界面使用 Adobe 思源宋体 CN 常规体（简体中文）。字体许可见 PetitPrince-1.0.2/game/Font-License.txt。
+标题字体 Crimson Text 的许可见 PetitPrince-1.0.2/game/fonts/OFL.txt。
+
+本项目供个人非商业文学欣赏、语言与技术学习使用。版本号 1.0.2 指本项目发行版本。
